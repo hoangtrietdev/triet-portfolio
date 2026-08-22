@@ -27,7 +27,7 @@ const ProjectsSection = () => {
       title: 'Study Overseas Roadmap',
       description: 'Engineered a comprehensive study abroad guidance platform using Next.js, TypeScript, and Supabase. Integrated Groq AI API for real-time chatbot assistance across 8 roadmap stages with bilingual support (English/Vietnamese), achieving 99.9% uptime.',
       technologies: ['Next.js', 'TypeScript', 'Supabase', 'Groq AI API', 'React Query'],
-      liveUrl: 'https://studyoverseasmap.com/',
+      liveUrl: 'https://studyaborad.hoangtriet.dev',
       featured: true,
     },
     {
